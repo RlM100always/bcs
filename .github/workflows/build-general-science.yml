@@ -1,0 +1,73 @@
+name: Build General Science Book
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'General Science/book.html'
+      - 'General Science/source.html'
+      - 'General Science/image_sources.json'
+      - 'General Science/tools/**'
+      - '.github/workflows/build-general-science.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Bengali fonts and PDF dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            fonts-noto-core fonts-noto-extra \
+            libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b \
+            libgdk-pixbuf-2.0-0 libcairo2 pandoc
+          fc-cache -f
+          fc-match 'Noto Sans Bengali'
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip beautifulsoup4 pillow weasyprint cairosvg
+
+      - name: Generate vector teaching diagrams
+        working-directory: General Science
+        run: python tools/create_diagrams.py
+
+      - name: Download and optimize licensed photographs
+        working-directory: General Science
+        run: python tools/download_assets.py
+
+      - name: Validate book and build PDF and LaTeX source
+        working-directory: General Science
+        run: python tools/build_book.py
+
+      - name: Commit generated assets and book files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'General Science/book.html' \
+                  'General Science/main.pdf' \
+                  'General Science/main.tex' \
+                  'General Science/image_sources.json' \
+                  'General Science/assets/images/' \
+                  'General Science/assets/diagrams/'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Build refreshed General Science book'
+            git push
+          else
+            echo 'No generated changes to commit.'
+          fi
