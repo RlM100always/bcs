@@ -67,6 +67,40 @@ for q in qas:
             text_node.replace_with(*replacement)
             already.add(term)
 
+# Give each question type a distinct answer structure before styling.
+for q in qas:
+    classes = set(q.get("class", []))
+    if "type-process" in classes:
+        for ol in q.select("ol"):
+            ol_classes = ol.get("class", [])
+            if "steps" not in ol_classes:
+                ol_classes.append("steps")
+                ol["class"] = ol_classes
+    if "type-list" in classes:
+        for ul in q.select("ul.answer-points"):
+            ul_classes = ul.get("class", [])
+            if "topic-list" not in ul_classes:
+                ul_classes.append("topic-list")
+                ul["class"] = ul_classes
+    if "type-cause" in classes:
+        for ul in q.select("ul.answer-points"):
+            ul_classes = ul.get("class", [])
+            if "cause-list" not in ul_classes:
+                ul_classes.append("cause-list")
+                ul["class"] = ul_classes
+    if "type-explain" in classes:
+        for ul in q.select("ul.answer-points"):
+            ul_classes = ul.get("class", [])
+            if "explain-list" not in ul_classes:
+                ul_classes.append("explain-list")
+                ul["class"] = ul_classes
+    if "type-definition" in classes:
+        for ul in q.select("ul.answer-points"):
+            ul_classes = ul.get("class", [])
+            if "definition-list" not in ul_classes:
+                ul_classes.append("definition-list")
+                ul["class"] = ul_classes
+
 for q in qas:
     qnum = q.select_one(".qnumber").get_text(" ", strip=True)
     for card_selector in (".example-box", ".detail-box"):
@@ -145,7 +179,25 @@ if style:
         ".data-table th:nth-child(2),.data-table td:nth-child(2){width:28%}",
         ".data-table th,.data-table td{overflow-wrap:anywhere;word-break:normal}",
         ".formula-box strong.term{display:inline;color:var(--accent);font-family:NotoBengali,sans-serif;font-size:inherit;line-height:inherit;letter-spacing:normal}",
-        ".formula-box .formula-note strong.term{display:inline}"
+        ".formula-box .formula-note strong.term{display:inline}",
+        ".qa.type-definition .lead{background:#173b3b;border-left:1.3mm solid #53c4b8;padding:4mm}",
+        ".qa.type-cause .lead{background:#3a2e20;border-left:1.3mm solid #e0ad54;padding:4mm}",
+        ".qa.type-explain .lead{background:#2c2940;border-left:1.3mm solid #a494e3;padding:4mm}",
+        ".qa.type-list .lead{background:#1d392f;border-left:1.3mm solid #6fc18d;padding:4mm}",
+        ".qa.type-process .lead{background:#1b3146;border-left:1.3mm solid #66aee7;padding:4mm}",
+        ".qa.type-comparison .lead{background:#3b2b2b;border-left:1.3mm solid #df8a75;padding:4mm}",
+        ".qa.type-calculation .lead{background:#253342;border-left:1.3mm solid #e2b35e;padding:4mm}",
+        ".qa.type-subparts .lead{background:#3a2f20;border-left:1.3mm solid #e2b35e;padding:4mm}",
+        ".qa.type-explain .explain{background:#1c2937;border-left:1mm solid #a494e3;padding:3.5mm 4mm;border-radius:2mm}",
+        ".qa .topic-list,.qa .cause-list{display:grid;grid-template-columns:1fr 1fr;gap:2mm;list-style:none;padding-left:0}",
+        ".qa .topic-list li,.qa .cause-list li{background:#1b2d3b;border:1px solid #344b5d;border-radius:2mm;padding:2.5mm 3mm;break-inside:avoid}",
+        ".qa .definition-list{padding-left:5mm}",
+        ".qa .explain-list li{margin-bottom:1.5mm}",
+        ".qa ol.steps{counter-reset:step;list-style:none;padding-left:0;display:grid;grid-template-columns:1fr 1fr;gap:2mm}",
+        ".qa ol.steps li{counter-increment:step;position:relative;background:#1a3040;border-left:1mm solid #66aee7;border-radius:2mm;padding:3mm 3mm 3mm 10mm;break-inside:avoid}",
+        ".qa ol.steps li::before{content:counter(step);position:absolute;left:3mm;top:2.5mm;color:#79c3ee;font-weight:700}",
+        ".qa.type-comparison table{font-size:9.5pt;width:100%;table-layout:fixed}",
+        ".qa.type-calculation .formula-box{border-left:1.3mm solid #e2b35e;background:#1d2c3c}"
     ]
     for rule in required_css:
         if rule not in css:
