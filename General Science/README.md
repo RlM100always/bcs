@@ -9,7 +9,7 @@ This folder contains the chapter-wise Bengali study book for the BCS written exa
 - \`main.pdf\` — final dark-theme A4 PDF. Photographs and diagrams are embedded as actual image data, not external links.
 - \`main.tex\` — editable LaTeX text-source export.
 - \`image_sources.json\` — photo metadata, creator, license, source page and download URL.
-- \`assets/diagrams/\` — eleven editable SVG diagrams and high-resolution PNG renders.
+- \`assets/diagrams/\` — sixteen editable SVG diagrams and high-resolution PNG renders.
 - \`assets/images/\` — twelve resized, licensed photographs used in the book.
 - \`QA_AUDIT.md\` — question-count, editorial and science-correction audit.
 - \`tools/create_diagrams.py\` — creates the ten vector diagrams and PNG renders.
@@ -36,3 +36,8 @@ The book uses 12 photographs from CDC/NIOSH, NASA/SPDF, USGS, Pexels and Unsplas
 ## Question coverage
 
 All 251 source questions are retained, arranged into five subject chapters. Repeated questions are kept because they appeared separately in the source material; their answers point back to the earlier explanation where appropriate. The one question whose wording is unclear in the supplied source is explicitly marked for confirmation rather than guessed.
+
+
+## Editorial revision (November 2026)
+
+Question-specific answer layouts replace the earlier repeated answer-card pattern. Five new original diagrams cover the photoelectric effect, myopia correction, Doppler shift, eutrophication and acid rain. The book contains 12 credited photographs and 16 original teaching diagrams.

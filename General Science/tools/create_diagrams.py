@@ -124,6 +124,83 @@ files["titration_curve.svg"] = svg(1200,520, """
 <text x="650" y="200" class="label">সমতুল্য বিন্দু</text><text x="150" y="455" class="small">শুরু</text><text x="600" y="455" text-anchor="middle" class="small">সমতুল্য আয়তন</text>
 """)
 
+
+files["photoelectric.svg"] = svg(1200,520, """
+<text x="600" y="55" text-anchor="middle" class="title">ফটোতড়িৎ ক্রিয়া</text>
+<rect x="700" y="135" width="35" height="260" rx="8" fill="#aeb9c4" stroke="#42586b" stroke-width="5"/>
+<text x="720" y="115" text-anchor="middle" class="label">ধাতব পৃষ্ঠ</text>
+<circle cx="150" cy="245" r="48" fill="#f4c54b" stroke="#c18b21" stroke-width="6"/>
+<path d="M205 245 H640" class="arrow" stroke="#d49a26"/>
+<text x="420" y="205" text-anchor="middle" class="label">ফোটন (hν)</text>
+<g fill="#e5a53d" stroke="#a56d20" stroke-width="3"><circle cx="805" cy="180" r="13"/><circle cx="875" cy="125" r="13"/><circle cx="960" cy="205" r="13"/></g>
+<path d="M750 180 Q790 110 835 80" class="arrow"/><path d="M750 260 Q830 220 910 150" class="arrow"/><path d="M750 330 Q850 320 970 265" class="arrow"/>
+<text x="920" y="95" class="label">নির্গত ইলেকট্রন</text>
+<text x="600" y="455" text-anchor="middle" class="small">ফোটনের শক্তি কার্যফলনের সমান বা বেশি হলে ইলেকট্রন বের হয়: hν = φ + Kmax</text>
+""")
+files["myopia.svg"] = svg(1200,560, """
+<text x="600" y="55" text-anchor="middle" class="title">মায়োপিয়া ও অবতল লেন্সে সংশোধন</text>
+<line x1="600" y1="95" x2="600" y2="475" stroke="#d6dde4" stroke-width="4"/>
+<text x="300" y="105" text-anchor="middle" class="label">মায়োপিয়া</text>
+<text x="900" y="105" text-anchor="middle" class="label">অবতল লেন্সে সংশোধন</text>
+<path d="M100 200 H180 M100 280 H180 M100 360 H180" stroke="#2868a3" stroke-width="7"/>
+<path d="M180 200 L350 260 L420 280 M180 280 L350 280 L420 280 M180 360 L350 300 L420 280" stroke="#2868a3" stroke-width="5" fill="none"/>
+<path d="M420 170 Q500 280 420 390" fill="#e1f0f5" stroke="#52849d" stroke-width="7"/>
+<line x1="470" y1="150" x2="470" y2="410" stroke="#bd5a4d" stroke-width="7"/>
+<text x="455" y="445" class="small">রেটিনা</text><circle cx="350" cy="280" r="9" fill="#d44e4e"/><text x="310" y="150" class="small">ফোকাস আগে পড়ে</text>
+<path d="M650 200 H720 M650 280 H720 M650 360 H720" stroke="#2868a3" stroke-width="7"/>
+<path d="M720 200 L770 230 L820 250 M720 280 L770 280 L820 280 M720 360 L770 330 L820 310" stroke="#2868a3" stroke-width="5" fill="none"/>
+<path d="M770 205 Q745 280 770 355 Q795 280 770 205" fill="#e9f3fa" stroke="#39749b" stroke-width="6"/>
+<path d="M820 250 L1000 280 M820 280 L1000 280 M820 310 L1000 280" stroke="#2868a3" stroke-width="5" fill="none"/>
+<path d="M1000 170 Q1080 280 1000 390" fill="#e1f0f5" stroke="#52849d" stroke-width="7"/>
+<line x1="1050" y1="150" x2="1050" y2="410" stroke="#bd5a4d" stroke-width="7"/>
+<circle cx="1050" cy="280" r="9" fill="#3d9b64"/><text x="1040" y="445" class="small">রেটিনা</text>
+<text x="600" y="510" text-anchor="middle" class="small">অবতল লেন্স ফোকাসকে রেটিনায় আনতে সাহায্য করে</text>
+""")
+files["doppler.svg"] = svg(1200,520, """
+<text x="600" y="55" text-anchor="middle" class="title">ডপলার ক্রিয়া: চলন্ত শব্দ উৎস</text>
+<g fill="none" stroke="#4c88b8" stroke-width="5">
+<circle cx="280" cy="260" r="65"/><circle cx="390" cy="260" r="110"/><circle cx="500" cy="260" r="155"/><circle cx="610" cy="260" r="200"/>
+</g>
+<path d="M650 260 H760" class="arrow" stroke="#d35c4d"/><circle cx="650" cy="260" r="20" fill="#d35c4d"/>
+<text x="650" y="215" text-anchor="middle" class="small">চলন্ত উৎস</text>
+<g fill="none" stroke="#d35c4d" stroke-width="5"><path d="M700 130 Q760 260 700 390"/><path d="M745 160 Q795 260 745 360"/><path d="M785 185 Q825 260 785 335"/></g>
+<circle cx="1000" cy="260" r="25" fill="#3f7e58"/><text x="1000" y="315" text-anchor="middle" class="label">শ্রোতা</text>
+<text x="210" y="455" class="small">পেছনে: তরঙ্গফ্রন্ট দূরে দূরে</text><text x="820" y="455" class="small">সামনে: তরঙ্গফ্রন্ট ঘন</text>
+<text x="600" y="490" text-anchor="middle" class="small">উৎস কাছে এলে বেশি কম্পাঙ্ক; দূরে গেলে কম কম্পাঙ্ক</text>
+""")
+files["eutrophication.svg"] = svg(1200,520, """
+<text x="600" y="55" text-anchor="middle" class="title">ইউট্রোফিকেশন ও মাছের অক্সিজেন-ঘাটতি</text>
+<g transform="translate(45 170)">
+<rect x="0" y="0" width="190" height="150" rx="16" fill="#e7f0d8" stroke="#759b55" stroke-width="5"/>
+<rect x="235" y="0" width="190" height="150" rx="16" fill="#d7eddf" stroke="#4d9b6b" stroke-width="5"/>
+<rect x="470" y="0" width="190" height="150" rx="16" fill="#f6e8c9" stroke="#c49b4f" stroke-width="5"/>
+<rect x="705" y="0" width="190" height="150" rx="16" fill="#f5d8d3" stroke="#bf675d" stroke-width="5"/>
+<g text-anchor="middle" font-size="24" font-weight="700"><text x="95" y="55">সার/বর্জ্য</text><text x="330" y="55">শৈবাল বৃদ্ধি</text><text x="565" y="55">পচন</text><text x="800" y="55">DO কমে</text></g>
+<g text-anchor="middle" class="small"><text x="95" y="100">N ও P বাড়ে</text><text x="330" y="100">Algal bloom</text><text x="565" y="100">অণুজীব O₂ খরচ</text><text x="800" y="100">মাছের শ্বাসকষ্ট</text></g>
+<path d="M193 75 H228 M428 75 H463 M663 75 H698" class="arrow"/>
+</g>
+<path d="M980 265 Q1040 220 1100 265 Q1040 310 980 265" fill="#e7a85d" stroke="#996a3b" stroke-width="5"/>
+<text x="1040" y="365" text-anchor="middle" class="small">মাছ</text>
+<text x="600" y="440" text-anchor="middle" class="small">এয়ারেশন সাময়িকভাবে DO বাড়ায়; পুষ্টি ও বর্জ্যের উৎস কমানো দীর্ঘমেয়াদি সমাধান</text>
+""")
+files["acid_rain.svg"] = svg(1200,520, """
+<text x="600" y="55" text-anchor="middle" class="title">অ্যাসিড বৃষ্টি কীভাবে তৈরি হয়</text>
+<rect x="70" y="280" width="220" height="125" rx="8" fill="#b7c5d0" stroke="#566a79" stroke-width="5"/>
+<rect x="115" y="210" width="50" height="70" fill="#8999a7" stroke="#566a79" stroke-width="4"/>
+<rect x="210" y="170" width="42" height="110" fill="#8999a7" stroke="#566a79" stroke-width="4"/>
+<path d="M140 205 Q120 145 165 115 Q210 90 235 140" fill="none" stroke="#7a8790" stroke-width="18" stroke-linecap="round"/>
+<text x="180" y="445" text-anchor="middle" class="small">শিল্প ও যানবাহন</text>
+<path d="M290 190 Q390 120 500 165" class="arrow"/>
+<g fill="#e8edf1" stroke="#82919d" stroke-width="5"><ellipse cx="600" cy="145" rx="160" ry="60"/><ellipse cx="500" cy="165" rx="85" ry="45"/><ellipse cx="700" cy="165" rx="90" ry="45"/></g>
+<text x="600" y="150" text-anchor="middle" font-size="26" font-weight="700">SO₂ + NOₓ</text>
+<text x="600" y="215" text-anchor="middle" class="small">বায়ুমণ্ডলে বিক্রিয়া করে H₂SO₄ ও HNO₃</text>
+<path d="M600 230 V300" class="arrow"/>
+<g stroke="#4d83b1" stroke-width="7" stroke-linecap="round"><path d="M520 315 l-10 25 M575 315 l-10 25 M630 315 l-10 25 M685 315 l-10 25"/></g>
+<text x="600" y="380" text-anchor="middle" class="label">অম্লীয় বৃষ্টি</text>
+<path d="M720 345 Q820 380 900 345 Q980 310 1080 350" fill="none" stroke="#4d83b1" stroke-width="18"/>
+<text x="920" y="420" text-anchor="middle" class="small">মাটি, জলাশয় ও স্থাপনার ক্ষতি</text>
+""")
+
 for name, content in files.items():
     svg_path = OUT / name
     svg_path.write_text(content, encoding="utf-8")

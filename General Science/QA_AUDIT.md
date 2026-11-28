@@ -62,3 +62,8 @@ The following high-risk or easily confused areas were checked against textbooks,
 - CDC/NIOSH, NASA/SPDF, USGS, Pexels and Unsplash — source photographs and their usage terms.
 
 This audit records the review scope and the corrections made. It does not claim that every possible scientific nuance in every answer has been independently peer-reviewed.
+
+
+## Second editorial pass — question-specific corrections
+
+Reworked the repeated or mismatched answers in the Light, Sound, Water, and Acid/Base/Salt chapters. The edits cover the photoelectric effect, ruby laser, refraction, complementary colours, infrared and radio waves, Doppler effect, noise pollution, echo, reverberation, water-quality testing, algal bloom, BOD/COD, Bangladesh water pollution, Sitakunda depot fire, acid-control laws, amphiprotic water, Arrhenius theory, rust, non-redox reactions and pH calculation. Five additional diagrams are included. The revised book has 12 credited photographs and 16 original teaching diagrams.

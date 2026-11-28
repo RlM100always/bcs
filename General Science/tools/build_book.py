@@ -25,7 +25,7 @@ for img in soup.find_all("img"):
     if not path.is_file() or path.stat().st_size < 1024:
         raise FileNotFoundError(f"Missing or invalid image file: {path}")
     image_paths.append(src)
-assert len(image_paths) == 23, f"Expected 23 embedded images (12 external photographs + 11 teaching diagrams), found {len(image_paths)}"
+assert len(image_paths) == 28, f"Expected 28 embedded images (12 photos + 16 diagrams), found {len(image_paths)}"
 assert photo_paths.issubset(set(image_paths)), "At least one credited photograph is not placed in the book."
 
 terms = [
@@ -146,7 +146,7 @@ if source_page:
     source_page.clear()
     h1 = soup.new_tag("h1"); h1.string = "ছবি ও চিত্রের উৎস এবং লাইসেন্স"; source_page.append(h1)
     intro = soup.new_tag("p")
-    intro.string = "এই সংস্করণে ১২টি উৎস-স্বীকৃত আলোকচিত্র এবং ১১টি নিজস্ব শিক্ষামূলক চিত্র PDF-এর ভেতরে যুক্ত আছে। আলোকচিত্রগুলো page layout-এর জন্য resize ও compress করা হয়েছে; প্রতিটি ছবির মূল লেখক, উৎস ও লাইসেন্স নিচে দেওয়া হলো।"
+    intro.string = "এই সংস্করণে ১২টি উৎস-স্বীকৃত আলোকচিত্র এবং ১৬টি নিজস্ব শিক্ষামূলক চিত্র PDF-এর ভেতরে যুক্ত আছে। আলোকচিত্রগুলো page layout-এর জন্য resize ও compress করা হয়েছে; প্রতিটি ছবির মূল লেখক, উৎস ও লাইসেন্স নিচে দেওয়া হলো।"
     source_page.append(intro)
     ol = soup.new_tag("ol", attrs={"class":"image-credits"})
     for item in manifest:
@@ -161,7 +161,7 @@ if source_page:
     source_page.append(ol)
     h2 = soup.new_tag("h2"); h2.string = "নিজস্ব শিক্ষামূলক চিত্র"; source_page.append(h2)
     p = soup.new_tag("p")
-    p.string = "ফাইবার অপটিক, তড়িৎচৌম্বক বর্ণালি, রংধনু, কানের শ্রবণপথ, চৌম্বক বলরেখা, পানি শোধন, আর্সেনিক মুক্তি, pH স্কেল, মরিচা এবং টাইট্রেশন কার্ভের চিত্রগুলো বইয়ের জন্য প্রস্তুত করা হয়েছে। এগুলো ধারণা বোঝানোর সরলীকৃত চিত্র।"
+    p.string = "ফাইবার অপটিক, তড়িৎচৌম্বক বর্ণালি, রংধনু, রুবি লেজার, কানের শ্রবণপথ, চৌম্বক বলরেখা, পানি শোধন, আর্সেনিক মুক্তি, pH স্কেল, মরিচা, টাইট্রেশন কার্ভ, ফটোতড়িৎ ক্রিয়া, মায়োপিয়া, ডপলার ক্রিয়া, ইউট্রোফিকেশন ও অ্যাসিড বৃষ্টির চিত্রগুলো বইয়ের জন্য প্রস্তুত করা হয়েছে। এগুলো ধারণা বোঝানোর সরলীকৃত চিত্র।"
     source_page.append(p)
 
 for p in list(soup.find_all("p")):
@@ -173,32 +173,7 @@ for ul in soup.select("ul.image-links"):
 style = soup.find("style")
 if style:
     css = style.get_text()
-    required_css = [
-        ".term{color:var(--accent);font-weight:700}",
-        ".data-table th:first-child,.data-table td:first-child{width:22%}",
-        ".data-table th:nth-child(2),.data-table td:nth-child(2){width:28%}",
-        ".data-table th,.data-table td{overflow-wrap:anywhere;word-break:normal}",
-        ".formula-box strong.term{display:inline;color:var(--accent);font-family:NotoBengali,sans-serif;font-size:inherit;line-height:inherit;letter-spacing:normal}",
-        ".formula-box .formula-note strong.term{display:inline}",
-        ".qa.type-definition .lead{background:#173b3b;border-left:1.3mm solid #53c4b8;padding:4mm}",
-        ".qa.type-cause .lead{background:#3a2e20;border-left:1.3mm solid #e0ad54;padding:4mm}",
-        ".qa.type-explain .lead{background:#2c2940;border-left:1.3mm solid #a494e3;padding:4mm}",
-        ".qa.type-list .lead{background:#1d392f;border-left:1.3mm solid #6fc18d;padding:4mm}",
-        ".qa.type-process .lead{background:#1b3146;border-left:1.3mm solid #66aee7;padding:4mm}",
-        ".qa.type-comparison .lead{background:#3b2b2b;border-left:1.3mm solid #df8a75;padding:4mm}",
-        ".qa.type-calculation .lead{background:#253342;border-left:1.3mm solid #e2b35e;padding:4mm}",
-        ".qa.type-subparts .lead{background:#3a2f20;border-left:1.3mm solid #e2b35e;padding:4mm}",
-        ".qa.type-explain .explain{background:#1c2937;border-left:1mm solid #a494e3;padding:3.5mm 4mm;border-radius:2mm}",
-        ".qa .topic-list,.qa .cause-list{display:grid;grid-template-columns:1fr 1fr;gap:2mm;list-style:none;padding-left:0}",
-        ".qa .topic-list li,.qa .cause-list li{background:#1b2d3b;border:1px solid #344b5d;border-radius:2mm;padding:2.5mm 3mm;break-inside:avoid}",
-        ".qa .definition-list{padding-left:5mm}",
-        ".qa .explain-list li{margin-bottom:1.5mm}",
-        ".qa ol.steps{counter-reset:step;list-style:none;padding-left:0;display:grid;grid-template-columns:1fr 1fr;gap:2mm}",
-        ".qa ol.steps li{counter-increment:step;position:relative;background:#1a3040;border-left:1mm solid #66aee7;border-radius:2mm;padding:3mm 3mm 3mm 10mm;break-inside:avoid}",
-        ".qa ol.steps li::before{content:counter(step);position:absolute;left:3mm;top:2.5mm;color:#79c3ee;font-weight:700}",
-        ".qa.type-comparison table{font-size:9.5pt;width:100%;table-layout:fixed}",
-        ".qa.type-calculation .formula-box{border-left:1.3mm solid #e2b35e;background:#1d2c3c}"
-    ]
+    required_css = []
     for rule in required_css:
         if rule not in css:
             style.append(rule + "\n")
