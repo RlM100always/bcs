@@ -25,7 +25,7 @@ for img in soup.find_all("img"):
     if not path.is_file() or path.stat().st_size < 1024:
         raise FileNotFoundError(f"Missing or invalid image file: {path}")
     image_paths.append(src)
-assert len(image_paths) == 22, f"Expected 22 embedded images (12 photos + 10 diagrams), found {len(image_paths)}"
+assert len(image_paths) == 23, f"Expected 23 embedded images (13 credited external images + 10 teaching diagrams), found {len(image_paths)}"
 assert photo_paths.issubset(set(image_paths)), "At least one credited photograph is not placed in the book."
 
 terms = [
@@ -112,7 +112,7 @@ if source_page:
     source_page.clear()
     h1 = soup.new_tag("h1"); h1.string = "ছবি ও চিত্রের উৎস এবং লাইসেন্স"; source_page.append(h1)
     intro = soup.new_tag("p")
-    intro.string = "এই সংস্করণে ১২টি বাস্তব আলোকচিত্র এবং ১০টি নিজস্ব শিক্ষামূলক চিত্র PDF-এর ভেতরে যুক্ত আছে। আলোকচিত্রগুলো page layout-এর জন্য resize ও compress করা হয়েছে; প্রতিটি ছবির মূল লেখক, উৎস ও লাইসেন্স নিচে দেওয়া হলো।"
+    intro.string = "এই সংস্করণে ১৩টি উৎস-স্বীকৃত ছবি/চিত্র এবং ১০টি নিজস্ব শিক্ষামূলক চিত্র PDF-এর ভেতরে যুক্ত আছে। আলোকচিত্রগুলো page layout-এর জন্য resize ও compress করা হয়েছে; প্রতিটি ছবির মূল লেখক, উৎস ও লাইসেন্স নিচে দেওয়া হলো।"
     source_page.append(intro)
     ol = soup.new_tag("ol", attrs={"class":"image-credits"})
     for item in manifest:

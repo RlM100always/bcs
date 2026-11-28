@@ -36,6 +36,18 @@
     ]
   },
   {
+    "file": "assets/images/ruby_laser.jpg",
+    "title": "FDA illustration of a basic laser assembly",
+    "author": "U.S. Food and Drug Administration (FDA)",
+    "license": "Public domain (U.S. federal government work)",
+    "license_url": "https://www.usa.gov/government-works",
+    "source_page": "https://www.fda.gov/radiation-emitting-products/laser-products-and-instruments/frequently-asked-questions-about-lasers",
+    "download_url": "https://www.fda.gov/media/74611/download",
+    "used_in": [
+      "আলো অধ্যায় · প্রশ্ন ২৭"
+    ]
+  },
+  {
     "file": "assets/images/sound_level_meter.jpg",
     "title": "NIOSH sound-level meter app and measurement microphones",
     "author": "Chuck Kardous / NIOSH",
