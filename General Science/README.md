@@ -31,7 +31,7 @@ The PDF is rendered with WeasyPrint and Noto Sans Bengali so Bengali punctuation
 
 ## Image and diagram policy
 
-The book uses 12 real photographs from Wikimedia Commons and NASA/SPDF. The source, creator and license are recorded in \`image_sources.json\` and printed in the image-credit section. Photographs are resized and compressed for the PDF; the original image pages remain linked. Ten simplified teaching diagrams are included near the questions they explain; their editable SVG originals are kept beside the PNG renders. They are labelled as teaching diagrams, not photographs or experimental results.
+The book uses 12 real photographs from FDA, CDC/NIOSH, NASA/SPDF, USGS, Pexels and Unsplash. The source, creator and license are recorded in \`image_sources.json\` and printed in the image-credit section. Photographs are resized and compressed for the PDF; the original image pages remain linked. Ten simplified teaching diagrams are included near the questions they explain; their editable SVG originals are kept beside the PNG renders. They are labelled as teaching diagrams, not photographs or experimental results.
 
 ## Question coverage
 

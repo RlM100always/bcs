@@ -59,6 +59,6 @@ The following high-risk or easily confused areas were checked against textbooks,
 - WHO, *Arsenic* fact sheet and UNICEF/WHO *Arsenic Primer* — health effects, drinking-water guideline and groundwater mobilization.
 - Bangladesh Department of Public Health Engineering — drinking-water quality parameters.
 - U.S. Geological Survey — dissolved oxygen and biochemical oxygen demand.
-- Wikimedia Commons and NASA/SPDF — licensed photographs and their attribution details.
+- FDA, CDC/NIOSH, NASA/SPDF, USGS, Pexels and Unsplash — source photographs and their usage terms.
 
 This audit records the review scope and the corrections made. It does not claim that every possible scientific nuance in every answer has been independently peer-reviewed.
