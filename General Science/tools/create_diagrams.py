@@ -8,7 +8,7 @@ OUT = ROOT / "assets" / "diagrams"
 OUT.mkdir(parents=True, exist_ok=True)
 
 STYLE = """<style>
-text{font-family:"Noto Sans Bengali",sans-serif;fill:#183044}
+text{font-family:"Noto Sans Bengali",sans-serif;fill:#183044}.latin{font-family:"Noto Sans",sans-serif}
 .title{font-size:30px;font-weight:700}.label{font-size:23px}.small{font-size:18px}
 .line{stroke:#26465f;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .arrow{stroke:#26465f;stroke-width:5;fill:none;marker-end:url(#arrow)}
@@ -29,7 +29,7 @@ files["fiber_optic.svg"] = svg(1200,520, """
 <rect x="120" y="192" width="960" height="166" rx="83" fill="#fff" stroke="#5ba0ff" stroke-width="5"/>
 <path d="M155 275 L290 215 L425 335 L560 215 L695 335 L830 215 L965 335 L1040 275" fill="none" stroke="#e43c3c" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="135" y="145" class="label">আলো প্রবেশ</text><text x="1060" y="145" text-anchor="end" class="label">আলো বের হয়</text>
-<text x="600" y="435" text-anchor="middle" class="small">কোর: বেশি প্রতিসরাঙ্ক · ক্ল্যাডিং: কম প্রতিসরাঙ্ক</text>
+<text x="600" y="435" text-anchor="middle" class="small">কোর: বেশি প্রতিসরাঙ্ক; ক্ল্যাডিং: কম প্রতিসরাঙ্ক</text>
 """)
 files["em_spectrum.svg"] = svg(1200,520, """
 <text x="600" y="58" text-anchor="middle" class="title">তড়িৎচৌম্বক বর্ণালি</text>
@@ -38,7 +38,7 @@ files["em_spectrum.svg"] = svg(1200,520, """
 <rect x="0" y="0" width="145" height="125" rx="12" fill="#7c8795"/><rect x="150" y="0" width="145" height="125" rx="12" fill="#4e83bc"/><rect x="300" y="0" width="145" height="125" rx="12" fill="#e0a34b"/><rect x="450" y="0" width="145" height="125" rx="12" fill="#52b86c"/><rect x="600" y="0" width="145" height="125" rx="12" fill="#8b65c7"/><rect x="750" y="0" width="145" height="125" rx="12" fill="#e17b58"/><rect x="900" y="0" width="145" height="125" rx="12" fill="#b74a55"/>
 <g fill="#fff" text-anchor="middle" font-size="22" font-weight="700"><text x="72" y="52">বেতার</text><text x="222" y="52">মাইক্রো</text><text x="372" y="52">অবলোহিত</text><text x="522" y="52">দৃশ্যমান</text><text x="672" y="52">অতিবেগুনি</text><text x="822" y="52">এক্স-রে</text><text x="972" y="52">গামা</text></g>
 <g fill="#fff" text-anchor="middle" font-size="18"><text x="222" y="83">ওয়েভ</text><text x="822" y="83">রশ্মি</text></g></g>
-<path d="M90 350 H1110" class="arrow"/><text x="600" y="410" text-anchor="middle" class="label">কম্পাঙ্ক ও ফোটনের শক্তি বাড়ে →</text>
+<path d="M90 350 H1110" class="arrow"/><text x="600" y="410" text-anchor="middle" class="label">কম্পাঙ্ক ও ফোটনের শক্তি বাড়ে</text>
 """)
 files["rainbow.svg"] = svg(1200,520, """
 <text x="600" y="58" text-anchor="middle" class="title">বৃষ্টির ফোঁটায় রংধনু সৃষ্টি</text>
@@ -46,7 +46,7 @@ files["rainbow.svg"] = svg(1200,520, """
 <path d="M95 175 L475 240" stroke="#f4b942" stroke-width="12"/><path d="M475 240 Q600 120 725 240" fill="none" stroke="#f4b942" stroke-width="10"/>
 <path d="M725 240 Q765 330 650 405" fill="none" stroke="#e34c4c" stroke-width="10"/><path d="M725 240 Q775 350 675 420" fill="none" stroke="#4778d0" stroke-width="10"/>
 <path d="M725 240 L1090 150" stroke="#e34c4c" stroke-width="10"/><path d="M725 240 L1090 210" stroke="#f2a33b" stroke-width="10"/><path d="M725 240 L1090 270" stroke="#4e9d68" stroke-width="10"/><path d="M725 240 L1090 330" stroke="#4a75c8" stroke-width="10"/>
-<text x="105" y="135" class="label">সাদা সূর্যালোক</text><text x="920" y="120" class="label">বিভিন্ন বর্ণ</text><text x="600" y="480" text-anchor="middle" class="small">প্রতিসরণ → বিচ্ছুরণ → অভ্যন্তরীণ প্রতিফলন → পুনরায় প্রতিসরণ</text>
+<text x="105" y="135" class="label">সাদা সূর্যালোক</text><text x="920" y="120" class="label">বিভিন্ন বর্ণ</text><text x="600" y="480" text-anchor="middle" class="small">প্রতিসরণ; এরপর বিচ্ছুরণ; তারপর অভ্যন্তরীণ প্রতিফলন; শেষে পুনরায় প্রতিসরণ</text>
 """)
 files["ear_path.svg"] = svg(1200,520, """
 <text x="600" y="55" text-anchor="middle" class="title">মানুষের কানে শব্দ চলার পথ</text>
@@ -60,16 +60,16 @@ files["ear_path.svg"] = svg(1200,520, """
 files["magnetic_field.svg"] = svg(1200,520, """
 <text x="600" y="55" text-anchor="middle" class="title">দণ্ড চুম্বকের চৌম্বক বলরেখা</text>
 <rect x="430" y="205" width="340" height="115" rx="8" fill="#f4f6f8" stroke="#334c62" stroke-width="6"/><rect x="430" y="205" width="170" height="115" fill="#d95b5b"/><rect x="600" y="205" width="170" height="115" fill="#4b7cc4"/>
-<text x="515" y="275" text-anchor="middle" font-size="48" fill="#fff" font-weight="700">N</text><text x="685" y="275" text-anchor="middle" font-size="48" fill="#fff" font-weight="700">S</text>
+<text x="515" y="275" text-anchor="middle" font-size="48" fill="#fff" font-weight="700" class="latin">N</text><text x="685" y="275" text-anchor="middle" font-size="48" fill="#fff" font-weight="700" class="latin">S</text>
 <g fill="none" stroke="#3b8f8c" stroke-width="5"><path d="M455 205 C380 70 820 70 745 205"/><path d="M455 320 C380 455 820 455 745 320"/><path d="M430 230 C280 120 920 120 770 230"/><path d="M430 295 C280 405 920 405 770 295"/></g>
-<text x="600" y="490" text-anchor="middle" class="small">বাইরে N থেকে S; চুম্বকের ভেতরে S থেকে N — বন্ধ বক্ররেখা</text>
+<text x="600" y="490" text-anchor="middle" class="small">বাইরে উত্তর মেরু থেকে দক্ষিণ মেরু; ভেতরে দক্ষিণ থেকে উত্তর — বন্ধ বক্ররেখা</text>
 """)
 files["water_treatment.svg"] = svg(1200,520, """
 <text x="600" y="55" text-anchor="middle" class="title">পানীয় পানি শোধনের সাধারণ ধাপ</text>
 <g transform="translate(55 180)">
 <rect x="0" y="0" width="185" height="150" rx="18" fill="#d8efff" stroke="#4386ad" stroke-width="5"/><rect x="215" y="0" width="185" height="150" rx="18" fill="#e4f1db" stroke="#6a9d5a" stroke-width="5"/><rect x="430" y="0" width="185" height="150" rx="18" fill="#f7ebcf" stroke="#bd9952" stroke-width="5"/><rect x="645" y="0" width="185" height="150" rx="18" fill="#e5e0f7" stroke="#8974b8" stroke-width="5"/><rect x="860" y="0" width="185" height="150" rx="18" fill="#d8f0ed" stroke="#4d9c8f" stroke-width="5"/>
 <g text-anchor="middle" font-size="24" font-weight="700"><text x="92" y="58">ছাঁকনি</text><text x="307" y="58">জমাট বাঁধা</text><text x="522" y="58">অবক্ষেপণ</text><text x="737" y="58">পরিস্রাবণ</text><text x="952" y="58">জীবাণুনাশ</text></g>
-<g text-anchor="middle" class="small"><text x="92" y="100">বড় ময়লা</text><text x="307" y="100">কণা একত্র</text><text x="522" y="100">তলায় জমা</text><text x="737" y="100">বালি/মিডিয়া</text><text x="952" y="100">ক্লোরিন/UV</text></g>
+<g text-anchor="middle" class="small"><text x="92" y="100">বড় ময়লা</text><text x="307" y="100">কণা একত্র</text><text x="522" y="100">তলায় জমা</text><text x="737" y="100">বালি/মিডিয়া</text><text x="952" y="100">ক্লোরিন বা অতিবেগুনি</text></g>
 <path d="M188 75 H208 M403 75 H423 M618 75 H638 M833 75 H853" class="arrow"/></g>
 <text x="600" y="420" text-anchor="middle" class="small">দূষকের ধরন অনুযায়ী অতিরিক্ত আর্সেনিক/লবণ অপসারণের ধাপ লাগতে পারে</text>
 """)
@@ -80,16 +80,16 @@ files["arsenic_release.svg"] = svg(1200,520, """
 <g fill="#9a7a50"><circle cx="200" cy="285" r="18"/><circle cx="310" cy="340" r="22"/><circle cx="480" cy="300" r="18"/><circle cx="700" cy="350" r="24"/><circle cx="900" cy="300" r="20"/></g>
 <g fill="#bb7549"><circle cx="260" cy="285" r="13"/><circle cx="560" cy="340" r="13"/><circle cx="800" cy="280" r="13"/></g>
 <path d="M600 95 V175" class="arrow"/><text x="620" y="105" class="label">জৈব পদার্থের অবক্ষয়</text>
-<text x="600" y="255" text-anchor="middle" class="label">FeOOH-এর বিজারণ ও দ্রবীভবন</text>
+<text x="600" y="255" text-anchor="middle" class="label">লোহা অক্সিহাইড্রক্সাইডের বিজারণ ও দ্রবীভবন</text>
 <path d="M600 275 V380" class="arrow"/><text x="625" y="390" class="label">আর্সেনিক পানিতে মুক্ত হয়</text>
 <text x="600" y="470" text-anchor="middle" class="small">এটি বাংলাদেশের বহু পলল-অ্যাকুইফারের একটি গুরুত্বপূর্ণ প্রক্রিয়া; সব স্থানে একমাত্র প্রক্রিয়া নয়</text>
 """)
 files["ph_scale.svg"] = svg(1200,430, """
-<text x="600" y="55" text-anchor="middle" class="title">pH স্কেল</text>
+<text x="600" y="55" text-anchor="middle" class="title latin">pH SCALE</text>
 <g transform="translate(80 145)">
-""" + "".join(f'<rect x="{i*74}" y="0" width="70" height="105" rx="8" fill="{c}" stroke="#ffffff" stroke-width="2"/><text x="{i*74+35}" y="65" text-anchor="middle" font-size="26" fill="#ffffff" font-weight="700">{i}</text>' for i,c in enumerate(["#c62828","#d84335","#e65b36","#ee813c","#f4a33f","#f2c24a","#65ad69","#3fa8a2","#3889b7","#3168ad","#4a55a5","#65489e","#7d3e8e","#943f78"])) + """</g>
+""" + "".join(f'<rect x="{i*68}" y="0" width="64" height="105" rx="8" fill="{c}" stroke="#ffffff" stroke-width="2"/><text x="{i*68+32}" y="65" text-anchor="middle" font-size="26" fill="#ffffff" font-weight="700">{i}</text>' for i,c in enumerate(["#c62828","#d84335","#e65b36","#ee813c","#f4a33f","#f2c24a","#65ad69","#3fa8a2","#3889b7","#3168ad","#4a55a5","#65489e","#7d3e8e","#943f78"])) + """</g>
 <text x="100" y="300" class="label">অম্লীয়</text><text x="600" y="300" text-anchor="middle" class="label">নিরপেক্ষ (৭)</text><text x="1090" y="300" text-anchor="end" class="label">ক্ষারীয়</text>
-<text x="600" y="365" text-anchor="middle" class="small">pH কমলে H⁺ ঘনমাত্রা বাড়ে; pH স্কেল লগারিদমিক</text>
+<text x="600" y="365" text-anchor="middle" class="small">স্কেলটি লগারিদমিক; মান কমলে অম্লত্ব বাড়ে</text>
 """)
 files["rust.svg"] = svg(1200,470, """
 <text x="600" y="55" text-anchor="middle" class="title">লোহায় মরিচা ধরার শর্ত ও প্রতিরোধ</text>

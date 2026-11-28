@@ -137,8 +137,19 @@ for ul in soup.select("ul.image-links"):
     ul.decompose()
 
 style = soup.find("style")
-if style and ".term{" not in style.get_text():
-    style.append("\n.term{color:var(--accent);font-weight:700}.data-table th:first-child,.data-table td:first-child{width:22%}.data-table th:nth-child(2),.data-table td:nth-child(2){width:28%}.data-table th,.data-table td{overflow-wrap:anywhere;word-break:normal}.formula-box strong.term{display:inline;color:var(--accent);font-family:NotoBengali,sans-serif;font-size:inherit;line-height:inherit;letter-spacing:normal}.formula-box .formula-note strong.term{display:inline}\n")
+if style:
+    css = style.get_text()
+    required_css = [
+        ".term{color:var(--accent);font-weight:700}",
+        ".data-table th:first-child,.data-table td:first-child{width:22%}",
+        ".data-table th:nth-child(2),.data-table td:nth-child(2){width:28%}",
+        ".data-table th,.data-table td{overflow-wrap:anywhere;word-break:normal}",
+        ".formula-box strong.term{display:inline;color:var(--accent);font-family:NotoBengali,sans-serif;font-size:inherit;line-height:inherit;letter-spacing:normal}",
+        ".formula-box .formula-note strong.term{display:inline}"
+    ]
+    for rule in required_css:
+        if rule not in css:
+            style.append(rule + "\\n")
 
 for ch in soup.select("section.chapter-start h1"):
     ch["bookmark-level"] = "1"
