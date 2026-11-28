@@ -45,8 +45,8 @@ The following high-risk or easily confused areas were checked against textbooks,
 
 ## Image and diagram check
 
-- 13 credited source images are downloaded by the build workflow, resized for the PDF, and embedded as local files.
-- 10 high-resolution PNG teaching diagrams are generated from editable local SVG source.
+- 12 photographs are downloaded by the build workflow, resized for the PDF, and embedded as local files.
+- 11 high-resolution PNG teaching diagrams are generated from editable local SVG source.
 - Each photograph has creator, source page, license link and a note that it was resized/compressed.
 - The PDF build fails if any of the 23 images is missing. This prevents the old problem where image links appeared in the HTML but the actual pictures were absent from the PDF.
 
@@ -59,6 +59,6 @@ The following high-risk or easily confused areas were checked against textbooks,
 - WHO, *Arsenic* fact sheet and UNICEF/WHO *Arsenic Primer* — health effects, drinking-water guideline and groundwater mobilization.
 - Bangladesh Department of Public Health Engineering — drinking-water quality parameters.
 - U.S. Geological Survey — dissolved oxygen and biochemical oxygen demand.
-- FDA, CDC/NIOSH, NASA/SPDF, USGS, Pexels and Unsplash — source photographs and their usage terms.
+- CDC/NIOSH, NASA/SPDF, USGS, Pexels and Unsplash — source photographs and their usage terms.
 
 This audit records the review scope and the corrections made. It does not claim that every possible scientific nuance in every answer has been independently peer-reviewed.

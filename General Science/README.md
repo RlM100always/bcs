@@ -9,8 +9,8 @@ This folder contains the chapter-wise Bengali study book for the BCS written exa
 - \`main.pdf\` — final dark-theme A4 PDF. Photographs and diagrams are embedded as actual image data, not external links.
 - \`main.tex\` — editable LaTeX text-source export.
 - \`image_sources.json\` — photo metadata, creator, license, source page and download URL.
-- \`assets/diagrams/\` — ten editable SVG diagrams and high-resolution PNG renders.
-- \`assets/images/\` — thirteen credited source images (including one laser-structure illustration) used in the book.
+- \`assets/diagrams/\` — eleven editable SVG diagrams and high-resolution PNG renders.
+- \`assets/images/\` — twelve resized, licensed photographs used in the book.
 - \`QA_AUDIT.md\` — question-count, editorial and science-correction audit.
 - \`tools/create_diagrams.py\` — creates the ten vector diagrams and PNG renders.
 - \`tools/download_assets.py\` — downloads and optimizes the licensed photo files.
@@ -31,7 +31,7 @@ The PDF is rendered with WeasyPrint and Noto Sans Bengali so Bengali punctuation
 
 ## Image and diagram policy
 
-The book uses 13 credited source images from FDA, CDC/NIOSH, NASA/SPDF, USGS, Pexels and Unsplash. The source, creator and license are recorded in \`image_sources.json\` and printed in the image-credit section. Photographs are resized and compressed for the PDF; the original image pages remain linked. Ten simplified teaching diagrams are included near the questions they explain; their editable SVG originals are kept beside the PNG renders. They are labelled as teaching diagrams, not photographs or experimental results.
+The book uses 12 photographs from CDC/NIOSH, NASA/SPDF, USGS, Pexels and Unsplash. The source, creator and license are recorded in \`image_sources.json\` and printed in the image-credit section. Photographs are resized and compressed for the PDF; the original image pages remain linked. Eleven simplified teaching diagrams are included near the questions they explain; their editable SVG originals are kept beside the PNG renders. They are labelled as teaching diagrams, not photographs or experimental results.
 
 ## Question coverage
 

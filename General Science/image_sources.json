@@ -1,12 +1,12 @@
 [
   {
     "file": "assets/images/laser_beam.jpg",
-    "title": "Three coloured laser beams",
-    "author": "U.S. Food and Drug Administration (FDA)",
-    "license": "Public domain (U.S. federal government work)",
-    "license_url": "https://www.usa.gov/government-works",
-    "source_page": "https://www.fda.gov/radiation-emitting-products/laser-products-and-instruments/frequently-asked-questions-about-lasers",
-    "download_url": "https://www.fda.gov/media/88217/download",
+    "title": "Red and green laser light beams",
+    "author": "Тимур Керимов",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "source_page": "https://www.pexels.com/photo/dynamic-red-and-green-laser-light-beams-display-29746597/",
+    "download_url": "https://images.pexels.com/photos/29746597/pexels-photo-29746597.jpeg?cs=srgb&dl=pexels-190703726-29746597.jpg&fm=jpg",
     "used_in": [
       "আলো অধ্যায় · প্রশ্ন ০১"
     ]
@@ -33,18 +33,6 @@
     "download_url": "https://images.unsplash.com/photo-1723177548474-b58ada59986b?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=1600",
     "used_in": [
       "আলো অধ্যায় · প্রশ্ন ১৯"
-    ]
-  },
-  {
-    "file": "assets/images/ruby_laser.jpg",
-    "title": "FDA illustration of a basic laser assembly",
-    "author": "U.S. Food and Drug Administration (FDA)",
-    "license": "Public domain (U.S. federal government work)",
-    "license_url": "https://www.usa.gov/government-works",
-    "source_page": "https://www.fda.gov/radiation-emitting-products/laser-products-and-instruments/frequently-asked-questions-about-lasers",
-    "download_url": "https://www.fda.gov/media/74611/download",
-    "used_in": [
-      "আলো অধ্যায় · প্রশ্ন ২৭"
     ]
   },
   {

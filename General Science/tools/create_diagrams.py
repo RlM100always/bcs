@@ -99,6 +99,22 @@ files["rust.svg"] = svg(1200,470, """
 <rect x="405" y="335" width="390" height="70" rx="18" fill="#a75d3e"/><text x="600" y="380" text-anchor="middle" font-size="30" fill="#fff" font-weight="700">জলযুক্ত আয়রন অক্সাইড (মরিচা)</text>
 <text x="600" y="445" text-anchor="middle" class="small">রোধ: রং/তেল, গ্যালভানাইজিং, ধাতব প্রলেপ বা উপযুক্ত সংকর ধাতু</text>
 """)
+files["ruby_laser.svg"] = svg(1200,520, """
+<text x="600" y="55" text-anchor="middle" class="title">রুবি লেজারের গঠন ও কাজের ধারণা</text>
+<rect x="300" y="205" width="600" height="105" rx="48" fill="#c95b67" stroke="#7e2638" stroke-width="7"/>
+<rect x="270" y="175" width="32" height="165" rx="5" fill="#35485b"/>
+<rect x="900" y="175" width="32" height="165" rx="5" fill="#9aa8b5" stroke="#35485b" stroke-width="4"/>
+<path d="M340 165 C380 110 820 110 860 165 M340 350 C380 405 820 405 860 350" fill="none" stroke="#5ba7d5" stroke-width="12" stroke-linecap="round"/>
+<path d="M370 165 Q400 205 370 350 M830 165 Q800 205 830 350" fill="none" stroke="#5ba7d5" stroke-width="8" stroke-dasharray="10 9"/>
+<path d="M932 258 H1080" stroke="#e3363d" stroke-width="12" stroke-linecap="round"/><path d="M1080 244 L1105 258 L1080 272 Z" fill="#e3363d"/>
+<text x="286" y="145" text-anchor="middle" class="small">সম্পূর্ণ প্রতিফলক</text>
+<text x="915" y="145" text-anchor="middle" class="small">আংশিক স্বচ্ছ দর্পণ</text>
+<text x="600" y="260" text-anchor="middle" font-size="29" fill="#ffffff" font-weight="700">সক্রিয় মাধ্যম: রুবি দণ্ড</text>
+<text x="600" y="295" text-anchor="middle" font-size="18" fill="#ffffff" class="latin">Cr3+ : Al2O3</text>
+<text x="600" y="115" text-anchor="middle" class="label">ফ্ল্যাশ ল্যাম্পের আলো দিয়ে পাম্পিং</text>
+<text x="1040" y="220" text-anchor="middle" class="label">লাল লেজার রশ্মি</text>
+<text x="600" y="455" text-anchor="middle" class="small">রুবি লেজারের নির্গত আলো লাল বর্ণের</text>
+""")
 files["titration_curve.svg"] = svg(1200,520, """
 <text x="600" y="55" text-anchor="middle" class="title">শক্তিশালী অ্যাসিড–ক্ষার টাইট্রেশন কার্ভ</text>
 <path d="M140 420 V115 M140 420 H1080" class="line"/>
