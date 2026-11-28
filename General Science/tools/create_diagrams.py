@@ -87,7 +87,7 @@ files["arsenic_release.svg"] = svg(1200,520, """
 files["ph_scale.svg"] = svg(1200,430, """
 <text x="600" y="55" text-anchor="middle" class="title latin">pH SCALE</text>
 <g transform="translate(80 145)">
-""" + "".join(f'<rect x="{i*68}" y="0" width="64" height="105" rx="8" fill="{c}" stroke="#ffffff" stroke-width="2"/><text x="{i*68+32}" y="65" text-anchor="middle" font-size="26" fill="#ffffff" font-weight="700">{i}</text>' for i,c in enumerate(["#c62828","#d84335","#e65b36","#ee813c","#f4a33f","#f2c24a","#65ad69","#3fa8a2","#3889b7","#3168ad","#4a55a5","#65489e","#7d3e8e","#943f78"])) + """</g>
+""" + "".join(f'<rect x="{i*68}" y="0" width="64" height="105" rx="8" fill="{c}" stroke="#ffffff" stroke-width="2"/><text x="{i*68+32}" y="65" text-anchor="middle" font-size="26" fill="#ffffff" font-weight="700">{i}</text>' for i,c in enumerate(["#c62828","#d84335","#e65b36","#ee813c","#f4a33f","#f2c24a","#b9c54d","#65ad69","#3fa8a2","#3889b7","#3168ad","#4a55a5","#65489e","#7d3e8e","#943f78"])) + """</g>
 <text x="100" y="300" class="label">অম্লীয়</text><text x="600" y="300" text-anchor="middle" class="label">নিরপেক্ষ (৭)</text><text x="1090" y="300" text-anchor="end" class="label">ক্ষারীয়</text>
 <text x="600" y="365" text-anchor="middle" class="small">স্কেলটি লগারিদমিক; মান কমলে অম্লত্ব বাড়ে</text>
 """)

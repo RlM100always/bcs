@@ -149,7 +149,7 @@ if style:
     ]
     for rule in required_css:
         if rule not in css:
-            style.append(rule + "\\n")
+            style.append(rule + "\n")
 
 for ch in soup.select("section.chapter-start h1"):
     ch["bookmark-level"] = "1"
